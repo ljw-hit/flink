@@ -215,3 +215,6 @@ Most Flink connectors have been externalized to individual repos under the [Apac
 
 Apache Flink is an open source project of The Apache Software Foundation (ASF).
 The Apache Flink project originated from the [Stratosphere](http://stratosphere.eu) research project.
+
+<!-- test: PR pipeline trial by ljw-hit on 2026-04-25 -->
+
